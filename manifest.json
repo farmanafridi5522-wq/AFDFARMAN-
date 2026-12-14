@@ -1,0 +1,9 @@
+{
+  "name": "AFDFARMAN",
+  "short_name": "AFDFARMAN",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0a7a42",
+  "theme_color": "#0a7a42",
+  "icons": []
+}
