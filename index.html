@@ -118,12 +118,9 @@ function doSearch(){
     else { b.style.display='none'; }
   });
 }
-async function openBook(url){
-  try{
-    var r = await fetch(url, {method:'HEAD'});
-    if(r.ok){ window.open(url,'_blank'); }
-    else { alert('Ye Book Abhi Coming Soon Hai! Jaldi Aa Rahi Hai ❤️'); }
-  }catch(e){ alert('Ye Book Abhi Coming Soon Hai! Jaldi Aa Rahi Hai ❤️'); }
+  function openBook(url){
+  window.open(url,'_blank');
+}
 }
 if('serviceWorker' in navigator){ navigator.serviceWorker.register('sw.js'); }
 </script>
