@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AFDFARMAN - Offline Books</title>
+<link rel="manifest" href="manifest.json">
+<style>
+*{box-sizing:border-box}
+body{font-family:sans-serif;background:#eef7ee;margin:0}
+.header{background:#0a7a42;color:white;text-align:center;padding:25px 15px;border-radius:0 0 20px 20px}
+.header h1{margin:0;font-size:32px}
+.search{margin:15px;padding:12px;width:calc(100% - 30px);border-radius:12px;border:1px solid #ccc;font-size:16px}
+.class-head{background:white;margin:12px 15px;padding:18px;border-radius:15px;box-shadow:0 3px 10px #ccc;cursor:pointer;display:flex;justify-content:space-between}
+.class-head b{color:#0a7a42;font-size:20px}
+.subjects{display:none;padding:0 15px}
+.box{background:white;padding:15px;border-radius:12px;margin:10px 0}
+.btn{display:block;background:#0a7a42;color:white;padding:11px;border-radius:10px;margin-top:8px;text-decoration:none;text-align:center;font-weight:bold;border:none;width:100%;font-size:16px;cursor:pointer}
+.btn2{background:#ff9800}
+.footer{text-align:center;padding:20px;color:#777}
+.note{background:#fff3cd;padding:10px;margin:15px;border-radius:10px;text-align:center}
+</style>
+</head>
+<body>
+
+<div class="header">
+<h1>AFDFARMAN</h1>
+<p>KPK Board | Class 8 to 12 | Offline Books</p>
+<p>Bina Internet Ke Chalegi</p>
+</div>
+
+<div class="note">📚 Book Par Click Karo - Agar Book Abhi Nahi Hai To "Coming Soon" Likha Aayega</div>
+
+<input class="search" id="searchBox" onkeyup="doSearch()" placeholder="Search karo... English, Maths...">
+
+<div class="class-head" onclick="show('c8')"><b>📚 Class 8</b><span>Open Karo 👇</span></div>
+<div id="c8" class="subjects">
+<div class="box"><h3>English</h3><button class="btn" onclick="openBook('pdf/class8-english-book.pdf')">📖 English Book</button><button class="btn btn2" onclick="openBook('pdf/class8-english-guide.pdf')">📕 English Guide</button></div>
+<div class="box"><h3>Urdu</h3><button class="btn" onclick="openBook('pdf/class8-urdu-book.pdf')">📖 Urdu Book</button><button class="btn btn2" onclick="openBook('pdf/class8-urdu-guide.pdf')">📕 Urdu Guide</button></div>
+<div class="box"><h3>Maths</h3><button class="btn" onclick="openBook('pdf/class8-maths-book.pdf')">📖 Maths Book</button><button class="btn btn2" onclick="openBook('pdf/class8-maths-guide.pdf')">📕 Maths Guide</button></div>
+<div class="box"><h3>Science</h3><button class="btn" onclick="openBook('pdf/class8-science-book.pdf')">📖 Science Book</button><button class="btn btn2" onclick="openBook('pdf/class8-science-guide.pdf')">📕 Science Guide</button></div>
+<div class="box"><h3>Islamiat</h3><button class="btn" onclick="openBook('pdf/class8-islamiat-book.pdf')">📖 Islamiat Book</button></div>
+<div class="box"><h3>Pak Studies</h3><button class="btn" onclick="openBook('pdf/class8-pakstudy-book.pdf')">📖 Pak Studies Book</button></div>
+<div class="box"><h3>Computer</h3><button class="btn" onclick="openBook('pdf/class8-computer-book.pdf')">📖 Computer Book</button></div>
+</div>
+
+<div class="class-head" onclick="show('c9')"><b>📚 Class 9</b><span>Open Karo 👇</span></div>
+<div id="c9" class="subjects">
+<div class="box"><h3>English</h3><button class="btn" onclick="openBook('pdf/class9-english-book.pdf')">📖 Book</button><button class="btn btn2" onclick="openBook('pdf/class9-english-guide.pdf')">📕 Guide</button></div>
+<div class="box"><h3>Urdu</h3><button class="btn" onclick="openBook('pdf/class9-urdu-book.pdf')">📖 Book</button><button class="btn btn2" onclick="openBook('pdf/class9-urdu-guide.pdf')">📕 Guide</button></div>
+<div class="box"><h3>Maths</h3><button class="btn" onclick="openBook('pdf/class9-maths-book.pdf')">📖 Book</button><button class="btn btn2" onclick="openBook('pdf/class9-maths-guide.pdf')">📕 Guide</button></div>
+<div class="box"><h3>Physics</h3><button class="btn" onclick="openBook('pdf/class9-physics-book.pdf')">📖 Book</button><button class="btn btn2" onclick="openBook('pdf/class9-physics-guide.pdf')">📕 Guide</button></div>
+<div class="box"><h3>Chemistry</h3><button class="btn" onclick="openBook('pdf/class9-chemistry-book.pdf')">📖 Book</button><button class="btn btn2" onclick="openBook('pdf/class9-chemistry-guide.pdf')">📕 Guide</button></div>
+<div class="box"><h3>Biology</h3><button class="btn" onclick="openBook('pdf/class9-biology-book.pdf')">📖 Book</button><button class="btn btn2" onclick="openBook('pdf/class9-biology-guide.pdf')">📕 Guide</button></div>
+<div class="box"><h3>Computer</h3><button class="btn" onclick="openBook('pdf/class9-computer-book.pdf')">📖 Book</button><button class="btn btn2" onclick="openBook('pdf/class9-computer-guide.pdf')">📕 Guide</button></div>
+<div class="box"><h3>Islamiat</h3><button class="btn" onclick="openBook('pdf/class9-islamiat-book.pdf')">📖 Book</button></div>
+<div class="box"><h3>Pak Studies</h3><button class="btn" onclick="openBook('pdf/class9-pakstudy-book.pdf')">📖 Book</button></div>
+</div>
+
+<div class="class-head" onclick="show('c10')"><b>📚 Class 10</b><span>Open Karo 👇</span></div>
+<div id="c10" class="subjects">
+<div class="box"><h3>English</h3><button class="btn" onclick="openBook('pdf/class10-english-book.pdf')">📖 Book</button><button class="btn btn2" onclick="openBook('pdf/class10-english-guide.pdf')">📕 Guide</button></div>
+<div class="box"><h3>Urdu</h3><button class="btn" onclick="openBook('pdf/class10-urdu-book.pdf')">📖 Book</button><button class="btn btn2" onclick="openBook('pdf/class10-urdu-guide.pdf')">📕 Guide</button></div>
+<div class="box"><h3>Maths</h3><button class="btn" onclick="openBook('pdf/class10-maths-book.pdf')">📖 Book</button><button class="btn btn2" onclick="openBook('pdf/class10-maths-guide.pdf')">📕 Guide</button></div>
+<div class="box"><h3>Physics</h3><button class="btn" onclick="openBook('pdf/class10-physics-book.pdf')">📖 Book</button><button class="btn btn2" onclick="openBook('pdf/class10-physics-guide.pdf')">📕 Guide</button></div>
+<div class="box"><h3>Chemistry</h3><button class="btn" onclick="openBook('pdf/class10-chemistry-book.pdf')">📖 Book</button><button class="btn btn2" onclick="openBook('pdf/class10-chemistry-guide.pdf')">📕 Guide</button></div>
+<div class="box"><h3>Biology</h3><button class="btn" onclick="openBook('pdf/class10-biology-book.pdf')">📖 Book</button><button class="btn btn2" onclick="openBook('pdf/class10-biology-guide.pdf')">📕 Guide</button></div>
+<div class="box"><h3>Computer</h3><button class="btn" onclick="openBook('pdf/class10-computer-book.pdf')">📖 Book</button><button class="btn btn2" onclick="openBook('pdf/class10-computer-guide.pdf')">📕 Guide</button></div>
+<div class="box"><h3>Islamiat</h3><button class="btn" onclick="openBook('pdf/class10-islamiat-book.pdf')">📖 Book</button></div>
+<div class="box"><h3>Pak Studies</h3><button class="btn" onclick="openBook('pdf/class10-pakstudy-book.pdf')">📖 Book</button></div>
+</div>
+
+<div class="class-head" onclick="show('c11')"><b>📚 1st Year - Class 11</b><span>Open Karo 👇</span></div>
+<div id="c11" class="subjects">
+<div class="box"><h3>English</h3><button class="btn" onclick="openBook('pdf/class11-english-book.pdf')">📖 Book</button><button class="btn btn2" onclick="openBook('pdf/class11-english-guide.pdf')">📕 Guide</button></div>
+<div class="box"><h3>Urdu</h3><button class="btn" onclick="openBook('pdf/class11-urdu-book.pdf')">📖 Book</button><button class="btn btn2" onclick="openBook('pdf/class11-urdu-guide.pdf')">📕 Guide</button></div>
+<div class="box"><h3>Physics</h3><button class="btn" onclick="openBook('pdf/class11-physics-book.pdf')">📖 Book</button><button class="btn btn2" onclick="openBook('pdf/class11-physics-guide.pdf')">📕 Guide</button></div>
+<div class="box"><h3>Chemistry</h3><button class="btn" onclick="openBook('pdf/class11-chemistry-book.pdf')">📖 Book</button><button class="btn btn2" onclick="openBook('pdf/class11-chemistry-guide.pdf')">📕 Guide</button></div>
+<div class="box"><h3>Biology</h3><button class="btn" onclick="openBook('pdf/class11-biology-book.pdf')">📖 Book</button><button class="btn btn2" onclick="openBook('pdf/class11-biology-guide.pdf')">📕 Guide</button></div>
+<div class="box"><h3>Maths</h3><button class="btn" onclick="openBook('pdf/class11-maths-book.pdf')">📖 Book</button><button class="btn btn2" onclick="openBook('pdf/class11-maths-guide.pdf')">📕 Guide</button></div>
+<div class="box"><h3>Computer</h3><button class="btn" onclick="openBook('pdf/class11-computer-book.pdf')">📖 Book</button><button class="btn btn2" onclick="openBook('pdf/class11-computer-guide.pdf')">📕 Guide</button></div>
+<div class="box"><h3>Islamiat</h3><button class="btn" onclick="openBook('pdf/class11-islamiat-book.pdf')">📖 Book</button></div>
+</div>
+
+<div class="class-head" onclick="show('c12')"><b>📚 2nd Year - Class 12</b><span>Open Karo 👇</span></div>
+<div id="c12" class="subjects">
+<div class="box"><h3>English</h3><button class="btn" onclick="openBook('pdf/class12-english-book.pdf')">📖 Book</button><button class="btn btn2" onclick="openBook('pdf/class12-english-guide.pdf')">📕 Guide</button></div>
+<div class="box"><h3>Urdu</h3><button class="btn" onclick="openBook('pdf/class12-urdu-book.pdf')">📖 Book</button><button class="btn btn2" onclick="openBook('pdf/class12-urdu-guide.pdf')">📕 Guide</button></div>
+<div class="box"><h3>Physics</h3><button class="btn" onclick="openBook('pdf/class12-physics-book.pdf')">📖 Book</button><button class="btn btn2" onclick="openBook('pdf/class12-physics-guide.pdf')">📕 Guide</button></div>
+<div class="box"><h3>Chemistry</h3><button class="btn" onclick="openBook('pdf/class12-chemistry-book.pdf')">📖 Book</button><button class="btn btn2" onclick="openBook('pdf/class12-chemistry-guide.pdf')">📕 Guide</button></div>
+<div class="box"><h3>Biology</h3><button class="btn" onclick="openBook('pdf/class12-biology-book.pdf')">📖 Book</button><button class="btn btn2" onclick="openBook('pdf/class12-biology-guide.pdf')">📕 Guide</button></div>
+<div class="box"><h3>Maths</h3><button class="btn" onclick="openBook('pdf/class12-maths-book.pdf')">📖 Book</button><button class="btn btn2" onclick="openBook('pdf/class12-maths-guide.pdf')">📕 Guide</button></div>
+<div class="box"><h3>Computer</h3><button class="btn" onclick="openBook('pdf/class12-computer-book.pdf')">📖 Book</button><button class="btn btn2" onclick="openBook('pdf/class12-computer-guide.pdf')">📕 Guide</button></div>
+<div class="box"><h3>Pak Studies</h3><button class="btn" onclick="openBook('pdf/class12-pakstudy-book.pdf')">📖 Book</button></div>
+</div>
+
+<div class="footer">AFDFARMAN - Made for KPK Students ❤️</div>
+
+<script>
+function show(id){
+  var all = document.querySelectorAll('.subjects');
+  all.forEach(function(el){
+    if(el.id === id){ el.style.display = (el.style.display === 'block') ? 'none' : 'block'; }
+    else { el.style.display = 'none'; }
+  });
+}
+function doSearch(){
+  var q = document.getElementById('searchBox').value.toLowerCase().trim();
+  var boxes = document.querySelectorAll('.box');
+  if(q === ""){
+    boxes.forEach(function(b){ b.style.display='block'; });
+    document.querySelectorAll('.subjects').forEach(function(s){ s.style.display='none'; });
+    return;
+  }
+  boxes.forEach(function(b){
+    var txt = b.innerText.toLowerCase();
+    if(txt.includes(q)){ b.style.display='block'; b.parentElement.style.display='block'; }
+    else { b.style.display='none'; }
+  });
+}
+async function openBook(url){
+  try{
+    var r = await fetch(url, {method:'HEAD'});
+    if(r.ok){ window.open(url,'_blank'); }
+    else { alert('Ye Book Abhi Coming Soon Hai! Jaldi Aa Rahi Hai ❤️'); }
+  }catch(e){ alert('Ye Book Abhi Coming Soon Hai! Jaldi Aa Rahi Hai ❤️'); }
+}
+if('serviceWorker' in navigator){ navigator.serviceWorker.register('sw.js'); }
+</script>
+</body>
+</html>
